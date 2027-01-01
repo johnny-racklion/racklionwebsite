@@ -1,18 +1,23 @@
 {
-  "generatedAt": "2027-01-01T06:48:32.090Z",
+  "generatedAt": "2027-01-01T19:48:58.616Z",
   "windowHours": 168,
   "maxArticleAgeDays": 30,
   "sourcesChecked": 11,
-  "sourcesSucceeded": 11,
-  "sourceFailures": [],
-  "recommendedSubject": "On-prem signal: servers, security, AI infrastructure",
+  "sourcesSucceeded": 10,
+  "sourceFailures": [
+    {
+      "source": "The Register",
+      "message": "No RSS items or Atom entries were found"
+    }
+  ],
+  "recommendedSubject": "On-prem signal: servers, storage, AI infrastructure",
   "topics": [
     {
       "name": "servers",
-      "count": 13
+      "count": 14
     },
     {
-      "name": "security",
+      "name": "storage",
       "count": 10
     },
     {
@@ -20,16 +25,16 @@
       "count": 9
     },
     {
-      "name": "power-cooling",
-      "count": 8
-    },
-    {
-      "name": "storage",
-      "count": 7
-    },
-    {
       "name": "cloud-risk",
-      "count": 5
+      "count": 6
+    },
+    {
+      "name": "power-cooling",
+      "count": 6
+    },
+    {
+      "name": "security",
+      "count": 6
     },
     {
       "name": "data-centers",
@@ -44,7 +49,7 @@
       "count": 2
     },
     {
-      "name": "edge",
+      "name": "data",
       "count": 2
     }
   ],
@@ -55,13 +60,6 @@
       "homepage": "https://www.datacenterknowledge.com",
       "category": "Data Centers",
       "itemCount": 3
-    },
-    {
-      "id": "the-register-infrastructure",
-      "name": "The Register",
-      "homepage": "https://www.theregister.com/on-prem/",
-      "category": "Infrastructure",
-      "itemCount": 12
     },
     {
       "id": "serve-the-home",
@@ -110,7 +108,7 @@
       "name": "Microsoft Azure Blog",
       "homepage": "https://azure.microsoft.com/en-us/blog/",
       "category": "Cloud",
-      "itemCount": 6
+      "itemCount": 5
     },
     {
       "id": "google-cloud",
@@ -144,28 +142,9 @@
         "storage",
         "chips"
       ],
-      "score": 119,
+      "score": 113,
       "whyUseful": "AI compute demand is stressing capacity, GPU access, and deployment economics.",
       "onPremAngle": "Capacity pressure",
-      "pressure": 100
-    },
-    {
-      "id": "e1a4a19b4f2dd2",
-      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "networks",
-      "publishedAt": "2026-12-30T13:11:00.000Z",
-      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
-      "tags": [
-        "ai-infrastructure",
-        "cloud-risk",
-        "power-cooling"
-      ],
-      "score": 118,
-      "whyUseful": "A risk, outage, latency, or compliance signal that can make controlled infrastructure more attractive.",
-      "onPremAngle": "Resilience pressure",
       "pressure": 100
     },
     {
@@ -182,50 +161,10 @@
         "servers",
         "storage"
       ],
-      "score": 112,
+      "score": 107,
       "whyUseful": "Power and cooling constraints shape where dense compute can realistically live.",
       "onPremAngle": "Capacity pressure",
       "pressure": 76
-    },
-    {
-      "id": "eecfb8ff51cf32",
-      "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
-      "url": "https://www.datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case",
-      "source": "Data Center Knowledge",
-      "sourceHomepage": "https://www.datacenterknowledge.com",
-      "category": "Data Centers",
-      "publishedAt": "2026-12-29T13:33:54.000Z",
-      "summary": "Prosecutors allege the cloud computing company conspired to transfer 576 servers containing Nvidia chips. The case exposes weaknesses in tracking AI hardware through international supply chains.",
-      "tags": [
-        "data-centers",
-        "ai-infrastructure",
-        "servers",
-        "chips"
-      ],
-      "score": 107,
-      "whyUseful": "AI compute demand is stressing capacity, GPU access, and deployment economics.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 82
-    },
-    {
-      "id": "a4244f3ae2a20e",
-      "title": "D-Link 800G Switch Packs 32 OSFP Ports Into 1RU on Broadcom Tomahawk 5 and Enterprise SONiC",
-      "url": "https://www.storagereview.com/news/d-link-800g-switch-dts-5800-32s-tomahawk-5-enterprise-sonic",
-      "source": "StorageReview",
-      "sourceHomepage": "https://www.storagereview.com",
-      "category": "Storage & Servers",
-      "publishedAt": "2026-12-31T18:11:26.000Z",
-      "summary": "D-Link has moved into 800G data center switching with the DTS-5800-32S, a 1RU switch with 32 OSFP ports built on Broadcom’s Tomahawk 5 silicon. It leads a four-model line that runs from 25G to 800G, alongside seven optical transceivers covering the same range...",
-      "tags": [
-        "data-centers",
-        "servers",
-        "storage",
-        "networking"
-      ],
-      "score": 104,
-      "whyUseful": "A facility, capacity, or colocation signal tied to the physical layer behind cloud and AI.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 74
     },
     {
       "id": "83f5374794de12",
@@ -248,6 +187,46 @@
       "pressure": 84
     },
     {
+      "id": "eecfb8ff51cf32",
+      "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
+      "url": "https://www.datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case",
+      "source": "Data Center Knowledge",
+      "sourceHomepage": "https://www.datacenterknowledge.com",
+      "category": "Data Centers",
+      "publishedAt": "2026-12-29T13:33:54.000Z",
+      "summary": "Prosecutors allege the cloud computing company conspired to transfer 576 servers containing Nvidia chips. The case exposes weaknesses in tracking AI hardware through international supply chains.",
+      "tags": [
+        "data-centers",
+        "ai-infrastructure",
+        "servers",
+        "chips"
+      ],
+      "score": 100,
+      "whyUseful": "AI compute demand is stressing capacity, GPU access, and deployment economics.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 82
+    },
+    {
+      "id": "a4244f3ae2a20e",
+      "title": "D-Link 800G Switch Packs 32 OSFP Ports Into 1RU on Broadcom Tomahawk 5 and Enterprise SONiC",
+      "url": "https://www.storagereview.com/news/d-link-800g-switch-dts-5800-32s-tomahawk-5-enterprise-sonic",
+      "source": "StorageReview",
+      "sourceHomepage": "https://www.storagereview.com",
+      "category": "Storage & Servers",
+      "publishedAt": "2026-12-31T18:11:26.000Z",
+      "summary": "D-Link has moved into 800G data center switching with the DTS-5800-32S, a 1RU switch with 32 OSFP ports built on Broadcom’s Tomahawk 5 silicon. It leads a four-model line that runs from 25G to 800G, alongside seven optical transceivers covering the same range...",
+      "tags": [
+        "data-centers",
+        "servers",
+        "storage",
+        "networking"
+      ],
+      "score": 98,
+      "whyUseful": "A facility, capacity, or colocation signal tied to the physical layer behind cloud and AI.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 74
+    },
+    {
       "id": "d8c0707855f8dc",
       "title": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
       "url": "https://www.datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers",
@@ -260,7 +239,7 @@
         "data-centers",
         "security"
       ],
-      "score": 96,
+      "score": 89,
       "whyUseful": "A facility, capacity, or colocation signal tied to the physical layer behind cloud and AI.",
       "onPremAngle": "Build-versus-rent signal",
       "pressure": 68
@@ -278,7 +257,7 @@
         "servers",
         "networking"
       ],
-      "score": 85,
+      "score": 78,
       "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
       "onPremAngle": "Build-versus-rent signal",
       "pressure": 58
@@ -295,27 +274,10 @@
       "tags": [
         "servers"
       ],
-      "score": 84,
+      "score": 77,
       "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
       "onPremAngle": "Build-versus-rent signal",
       "pressure": 50
-    },
-    {
-      "id": "4f027f627e9f81",
-      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "security",
-      "publishedAt": "2026-12-31T17:17:01.000Z",
-      "summary": "Sorry, security teams: You've got a lot of work to do",
-      "tags": [
-        "security"
-      ],
-      "score": 84,
-      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 60
     },
     {
       "id": "e1eca320979985",
@@ -355,40 +317,6 @@
       "pressure": 86
     },
     {
-      "id": "5c75d9466d2834",
-      "title": "Phishers created fake video conference to fool CEO into giving up his password",
-      "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "security",
-      "publishedAt": "2026-12-31T08:30:00.000Z",
-      "summary": "Be wary when someone asks you to download an update over Telegram",
-      "tags": [
-        "security"
-      ],
-      "score": 70,
-      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 60
-    },
-    {
-      "id": "5509263ff33ebc",
-      "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "ai and ml",
-      "publishedAt": "2026-12-29T14:47:00.000Z",
-      "summary": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for it",
-      "tags": [
-        "infrastructure"
-      ],
-      "score": 67,
-      "whyUseful": "Capacity pressure for teams weighing cloud convenience against control, cost, and resilience.",
-      "onPremAngle": "Capacity pressure",
-      "pressure": 62
-    },
-    {
       "id": "ff54be44e32f75",
       "title": "Global Data Center Battle Spills into Courts",
       "url": "https://www.datacenterknowledge.com/business/global-data-center-battle-spills-into-courts",
@@ -402,40 +330,6 @@
       ],
       "score": 66,
       "whyUseful": "A facility, capacity, or colocation signal tied to the physical layer behind cloud and AI.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 58
-    },
-    {
-      "id": "28bb7b89374bca",
-      "title": "Bringing old OSes back to life on modern hardware",
-      "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "on-prem",
-      "publishedAt": "2026-12-30T20:01:59.000Z",
-      "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
-      "tags": [
-        "private-cloud"
-      ],
-      "score": 65,
-      "whyUseful": "A direct private-cloud or hybrid-cloud signal for teams reconsidering what should run on-prem.",
-      "onPremAngle": "Private infrastructure signal",
-      "pressure": 60
-    },
-    {
-      "id": "3b558e7fe90c87",
-      "title": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
-      "url": "https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/",
-      "source": "ServeTheHome",
-      "sourceHomepage": "https://www.servethehome.com",
-      "category": "Servers & Hardware",
-      "publishedAt": "2026-12-30T04:56:35.000Z",
-      "summary": "We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node The post Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node appeared first on ServeTheHome .",
-      "tags": [
-        "servers"
-      ],
-      "score": 65,
-      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
       "onPremAngle": "Build-versus-rent signal",
       "pressure": 58
     },
@@ -459,72 +353,21 @@
       "pressure": 74
     },
     {
-      "id": "a2253487438212",
-      "title": "Acorn A3000 finds new life in a modern desktop companion",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "offbeat",
-      "publishedAt": "2026-12-31T13:44:59.000Z",
-      "summary": "\"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor.\"",
+      "id": "3b558e7fe90c87",
+      "title": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
+      "url": "https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/",
+      "source": "ServeTheHome",
+      "sourceHomepage": "https://www.servethehome.com",
+      "category": "Servers & Hardware",
+      "publishedAt": "2026-12-30T04:56:35.000Z",
+      "summary": "We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node The post Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node appeared first on ServeTheHome .",
       "tags": [
         "servers"
       ],
-      "score": 63,
+      "score": 58,
       "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
       "onPremAngle": "Build-versus-rent signal",
-      "pressure": 50
-    },
-    {
-      "id": "6da89bd9749293",
-      "title": "International Space Station chills out during the holidays",
-      "url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "science",
-      "publishedAt": "2026-12-30T14:36:40.000Z",
-      "summary": "Three spacewalks = one restored cooling loop",
-      "tags": [
-        "power-cooling"
-      ],
-      "score": 63,
-      "whyUseful": "Power and cooling constraints shape where dense compute can realistically live.",
-      "onPremAngle": "Capacity pressure",
-      "pressure": 60
-    },
-    {
-      "id": "164e87a5261675",
-      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
-      "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "databases",
-      "publishedAt": "2026-12-30T11:59:00.000Z",
-      "summary": "Open source database community takes cues from PostgreSQL as it courts developers",
-      "tags": [
-        "infrastructure"
-      ],
-      "score": 61,
-      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 50
-    },
-    {
-      "id": "9ae019ed2ef3fd",
-      "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
-      "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "hpc",
-      "publishedAt": "2026-12-29T09:28:00.000Z",
-      "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies",
-      "tags": [
-        "power-cooling"
-      ],
-      "score": 60,
-      "whyUseful": "Power and cooling constraints shape where dense compute can realistically live.",
-      "onPremAngle": "Capacity pressure",
-      "pressure": 60
+      "pressure": 58
     },
     {
       "id": "88dd127fc4520e",
@@ -539,7 +382,7 @@
         "servers",
         "storage"
       ],
-      "score": 59,
+      "score": 53,
       "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
       "onPremAngle": "Build-versus-rent signal",
       "pressure": 58
@@ -557,27 +400,10 @@
         "servers",
         "storage"
       ],
-      "score": 59,
+      "score": 53,
       "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
       "onPremAngle": "Build-versus-rent signal",
       "pressure": 58
-    },
-    {
-      "id": "fb23fa73a507ab",
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "security",
-      "publishedAt": "2026-12-28T14:01:00.000Z",
-      "summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
-      "tags": [
-        "security"
-      ],
-      "score": 55,
-      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 60
     },
     {
       "id": "f5b9d8cce2e80a",
@@ -703,57 +529,6 @@
       "pressure": 60
     },
     {
-      "id": "41c9bf4ab78a71",
-      "title": "SK hynix Starts Mass Production of 8-High HBM4E",
-      "url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
-      "source": "ServeTheHome",
-      "sourceHomepage": "https://www.servethehome.com",
-      "category": "Servers & Hardware",
-      "publishedAt": "2026-12-29T03:48:57.000Z",
-      "summary": "SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks The post SK hynix Starts Mass Production of 8-High HBM4E appeared first on ServeTheHome .",
-      "tags": [
-        "servers"
-      ],
-      "score": 46,
-      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 50
-    },
-    {
-      "id": "72ffee3b5b0f64",
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "security",
-      "publishedAt": "2026-12-28T22:03:09.000Z",
-      "summary": "The Claudefather is watching",
-      "tags": [
-        "security"
-      ],
-      "score": 46,
-      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 60
-    },
-    {
-      "id": "fda91e98f82f18",
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-      "source": "The Register",
-      "sourceHomepage": "https://www.theregister.com/on-prem/",
-      "category": "security",
-      "publishedAt": "2026-12-28T20:40:38.000Z",
-      "summary": "Researchers gained full control of the device without needing physical access",
-      "tags": [
-        "security"
-      ],
-      "score": 46,
-      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
-      "onPremAngle": "Build-versus-rent signal",
-      "pressure": 60
-    },
-    {
       "id": "6403d03ea908ae",
       "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
       "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
@@ -838,6 +613,227 @@
       "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
       "onPremAngle": "Build-versus-rent signal",
       "pressure": 50
+    },
+    {
+      "id": "e90f9b8790c597",
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "source": "Microsoft Azure Blog",
+      "sourceHomepage": "https://azure.microsoft.com/en-us/blog/",
+      "category": "Cloud",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog .",
+      "tags": [
+        "cloud-cost"
+      ],
+      "score": 45,
+      "whyUseful": "A cost or pricing signal that can change the math between public cloud and owned infrastructure.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 58
+    },
+    {
+      "id": "66369080b67ec5",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "source": "Cloudflare Blog",
+      "sourceHomepage": "https://blog.cloudflare.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+      "tags": [
+        "ai-infrastructure"
+      ],
+      "score": 45,
+      "whyUseful": "AI compute demand is stressing capacity, GPU access, and deployment economics.",
+      "onPremAngle": "AI compute pressure",
+      "pressure": 68
+    },
+    {
+      "id": "c81eff14b33cd1",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "source": "Microsoft Azure Blog",
+      "sourceHomepage": "https://azure.microsoft.com/en-us/blog/",
+      "category": "Cloud",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and...",
+      "tags": [
+        "storage"
+      ],
+      "score": 45,
+      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 58
+    },
+    {
+      "id": "41c9bf4ab78a71",
+      "title": "SK hynix Starts Mass Production of 8-High HBM4E",
+      "url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
+      "source": "ServeTheHome",
+      "sourceHomepage": "https://www.servethehome.com",
+      "category": "Servers & Hardware",
+      "publishedAt": "2026-12-29T03:48:57.000Z",
+      "summary": "SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks The post SK hynix Starts Mass Production of 8-High HBM4E appeared first on ServeTheHome .",
+      "tags": [
+        "servers"
+      ],
+      "score": 44,
+      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 50
+    },
+    {
+      "id": "52fd36c96c768b",
+      "title": "Dynatron J25 4U AMD SP7 Cooler Quick Look",
+      "url": "https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look/",
+      "source": "ServeTheHome",
+      "sourceHomepage": "https://www.servethehome.com",
+      "category": "Servers & Hardware",
+      "publishedAt": "2026-12-27T22:55:06.000Z",
+      "summary": "Today we are looking at Dynatron's towering 4U J25 cooler for socket SP7 processors. The sizeable cooler is able to remove up to 600 Watts of heat, allowing it handle AMD's most powerful Venice processors The post Dynatron J25 4U AMD SP7 Cooler Quick Look app...",
+      "tags": [
+        "servers"
+      ],
+      "score": 44,
+      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 50
+    },
+    {
+      "id": "e0d698a3e392c7",
+      "title": "Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look",
+      "url": "https://www.servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look/",
+      "source": "ServeTheHome",
+      "sourceHomepage": "https://www.servethehome.com",
+      "category": "Servers & Hardware",
+      "publishedAt": "2026-12-26T15:34:48.000Z",
+      "summary": "Today we are taking a quick look at Dell's Pro 7 Rechargeable Compact Keyboard and Mouse, which offer Bluetooth plus USB RF dongle connectivity for the supercapacitor-powered peripherals The post Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look app...",
+      "tags": [
+        "servers"
+      ],
+      "score": 44,
+      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 50
+    },
+    {
+      "id": "423f309a91700e",
+      "title": "AWS top dog in North American public cloud object storage",
+      "url": "https://www.blocksandfiles.com/public-cloud/2026/12/22/aws-top-dog-in-north-american-public-cloud-object-storage/5317732",
+      "source": "Blocks & Files",
+      "sourceHomepage": "https://blocksandfiles.com",
+      "category": "public cloud",
+      "publishedAt": "2026-12-22T16:59:00.000Z",
+      "summary": "No summary was provided by the source feed.",
+      "tags": [
+        "storage"
+      ],
+      "score": 43,
+      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 58
+    },
+    {
+      "id": "f6ce10a9e708c4",
+      "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
+      "source": "Blocks & Files",
+      "sourceHomepage": "https://blocksandfiles.com",
+      "category": "flash",
+      "publishedAt": "2026-12-21T13:48:00.000Z",
+      "summary": "No summary was provided by the source feed.",
+      "tags": [
+        "storage"
+      ],
+      "score": 43,
+      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 58
+    },
+    {
+      "id": "24810e976abc30",
+      "title": "Panzura gives AI agents permission-controlled access to its data",
+      "url": "https://www.blocksandfiles.com/data-management/2026/12/18/panzura-gives-ai-agents-permission-controlled-access-to-its-data/5317712",
+      "source": "Blocks & Files",
+      "sourceHomepage": "https://blocksandfiles.com",
+      "category": "data management",
+      "publishedAt": "2026-12-18T14:35:03.000Z",
+      "summary": "No summary was provided by the source feed.",
+      "tags": [
+        "data"
+      ],
+      "score": 43,
+      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 42
+    },
+    {
+      "id": "38075605e35f73",
+      "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+      "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
+      "source": "Google Cloud Blog",
+      "sourceHomepage": "https://cloud.google.com/blog",
+      "category": "chrome enterprise",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "summary": "Organizations around the world are redefining modern work, security, and productivity with Google Intelligent Endpoints . From safeguarding sensitive data in heavily regulated industries to mobilizing frontline workforces at scale, our enterprise customers an...",
+      "tags": [
+        "security"
+      ],
+      "score": 41,
+      "whyUseful": "Build-versus-rent signal for teams weighing cloud convenience against control, cost, and resilience.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 60
+    },
+    {
+      "id": "2aebb19486274d",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "Cloudflare Blog",
+      "sourceHomepage": "https://blog.cloudflare.com",
+      "category": "ai",
+      "publishedAt": "2026-12-22T17:10:18.000Z",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "tags": [
+        "cloud-risk"
+      ],
+      "score": 41,
+      "whyUseful": "A risk, outage, latency, or compliance signal that can make controlled infrastructure more attractive.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 50
+    },
+    {
+      "id": "0d62674f44768b",
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "source": "Microsoft Azure Blog",
+      "sourceHomepage": "https://azure.microsoft.com/en-us/blog/",
+      "category": "Cloud",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud. The post Sovereignty you can ver...",
+      "tags": [
+        "cloud-risk"
+      ],
+      "score": 41,
+      "whyUseful": "A risk, outage, latency, or compliance signal that can make controlled infrastructure more attractive.",
+      "onPremAngle": "Build-versus-rent signal",
+      "pressure": 60
+    },
+    {
+      "id": "b6d72e9f924cab",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source": "Cloudflare Blog",
+      "sourceHomepage": "https://blog.cloudflare.com",
+      "category": "ai",
+      "publishedAt": "2026-12-14T17:16:25.000Z",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "tags": [
+        "power-cooling"
+      ],
+      "score": 41,
+      "whyUseful": "Power and cooling constraints shape where dense compute can realistically live.",
+      "onPremAngle": "Capacity pressure",
+      "pressure": 60
     }
   ]
 }
